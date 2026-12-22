@@ -5,9 +5,9 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:171a17,50:2547c9,100:1d7a46&height=220&section=header&text=Ayan%20Mishra&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Linux-first%20builder%20%C2%B7%20systems%2C%20tools%20%26%20real%20users&descAlignY=58&descSize=18" alt="Ayan Mishra — Linux-first builder" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:171a17,50:2547c9,100:1d7a46&amp;height=220&amp;section=header&amp;text=Ayan%20Mishra&amp;fontSize=56&amp;fontColor=ffffff&amp;animation=fadeIn&amp;fontAlignY=38&amp;desc=Linux-first%20builder%20%C2%B7%20systems%2C%20tools%20and%20real%20users&amp;descAlignY=58&amp;descSize=18" alt="Ayan Mishra — Linux-first builder" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=1D7A46&center=true&vCenter=true&width=760&lines=Linux+is+home.+Windows+is+a+bridge.;Measure+%E2%86%92+decide+%E2%86%92+apply+with+undo;Sysadmin+by+day%2C+builder+by+night;Many+projects.+One+rule%3A+show+your+work." alt="Linux is home. Windows is a bridge." />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=600&amp;size=18&amp;duration=2800&amp;pause=900&amp;color=1D7A46&amp;center=true&amp;vCenter=true&amp;width=760&amp;lines=Linux+is+home.+Windows+is+a+bridge.;Measure+%E2%86%92+decide+%E2%86%92+apply+with+undo;Sysadmin+by+day%2C+builder+by+night;Many+projects.+One+rule%3A+show+your+work." alt="Linux is home. Windows is a bridge." />
 
 **System Analyst / Linux–Unix System Administrator at Merck India (MGCC, Bengaluru)**
 
@@ -49,41 +49,32 @@ history is part of the record.
 | **Real users first** | If a non-technical person can't use it calmly, it isn't finished. Developer depth stays one click away. |
 | **No placebo** | No RAM cleaners, no folklore tweaks, no promises the evidence can't cash. |
 
-## The lab — projects so far
+## The lab — public projects so far
 
 Equal weight, different lessons. More coming.
 
-### 🐧 Systems & tools
+### 🐧 Systems &amp; tools
 
 - **[WinTune](https://github.com/Ayan1302/WinTune)** — the bridge project:
   a Linux sysadmin's discipline pointed at a home Windows PC. Declarative,
   reproducible optimisation — measure, decide, apply with undo, watch drift.
   Not a debloater. Calm report-card dashboard anyone can click through,
   commands and journals for developers underneath.
-  *Code v1.22.2 · 547 tests · latest published exe v1.10.0 (unsigned, checksums included).*
+  *Python + PowerShell · 2 stars · code v1.22.2 · 547 tests · latest published exe v1.10.0 (unsigned, checksums included).*
   [![CI](https://github.com/Ayan1302/WinTune/actions/workflows/ci.yml/badge.svg)](https://github.com/Ayan1302/WinTune/actions/workflows/ci.yml)
   [![CodeQL](https://github.com/Ayan1302/WinTune/actions/workflows/codeql.yml/badge.svg)](https://github.com/Ayan1302/WinTune/actions/workflows/codeql.yml)
   [![Stars](https://img.shields.io/github/stars/Ayan1302/WinTune?style=flat-square&labelColor=f4f5f2&color=bd4b0f)](https://github.com/Ayan1302/WinTune)
-- **[WinTune-legacy](https://github.com/Ayan1302/WinTune-legacy)** — the
-  archived prototype. Kept visible; rebuilds make more sense with receipts.
-
-### 🌐 Web & civic
-
-- **[NagrikSetu](https://github.com/Ayan1302/NagrikSetu)** — civic problem
-  reporting for citizens and authorities: photo/location complaints, tracking,
-  categories, admin dashboard. React + TypeScript + Tailwind, mobile-first.
-  Where "the non-technical user comes first" started.
-- **[CRM](https://github.com/Ayan1302/CRM)** — full-stack CRM for customers,
-  invoices, inventory and expenses. React/Vite, Node/Express, MongoDB Atlas,
-  deployed on Netlify + Render.
 
 ### 👁️ Applied experiments
 
 - **[FaceDetection Attendance](https://github.com/Ayan1302/FaceDetection_Attendance_system)**
-  — Python/OpenCV face-recognition attendance with a timer lock against early
-  re-scanning. Systems that verify, not assume.
-- **[Demo](https://github.com/Ayan1302/Demo)** — my first Git repository.
-  Kept on purpose; everyone starts somewhere.
+  — Python facial-recognition attendance before and after class, with a timer
+  lock against early re-scanning. Systems that verify, not assume.
+- **[This profile](https://github.com/Ayan1302/Ayan1302)** — the lab
+  notebook itself, built in public like everything else here.
+
+Private experiments stay private until they earn a public release — the
+public list above is everything a visitor can actually open today.
 
 ## What's next
 
@@ -107,8 +98,6 @@ open an issue on it — or bring a problem worth measuring.
 | **Bash / shell** | Automation, glue, and thinking in pipelines |
 | **Python** | Analysis, tooling, OpenCV experiments, testable logic |
 | **PowerShell** | Windows audits and journal-first apply/undo (the bridge) |
-| **React / TypeScript / Tailwind** | NagrikSetu and CRM frontends |
-| **Node / Express / MongoDB** | CRM backend, invoices, inventory, expenses |
 | **HTML / CSS / JavaScript** | Single-file dashboards and web UIs |
 | **GitHub Actions** | CI, CodeQL, builds and draft releases |
 | **OpenCV** | Face-recognition attendance |
@@ -123,17 +112,17 @@ No borrowed stack, no logo wall. If it is listed here, it is in the work.
 - Explaining permissions and security warnings without frightening non-technical users.
 - Chasing CS2 / Valorant network spikes without blaming the wrong thing.
 
-Away from the terminal: films, late-night R&B, and ranked queues where the
+Away from the terminal: films, late-night R&amp;B, and ranked queues where the
 network graph matters more than it probably should.
 
 ## Activity
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Ayan1302&show_icons=true&bg_color=f4f5f2&title_color=2547c9&text_color=171a17&icon_color=1d7a46&border_color=dadcd5" alt="Ayan's GitHub stats" height="165" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ayan1302&layout=compact&bg_color=f4f5f2&title_color=2547c9&text_color=171a17&border_color=dadcd5" alt="Ayan's most used languages" height="165" />
+<img src="https://github-readme-stats.vercel.app/api?username=Ayan1302&amp;show_icons=true&amp;bg_color=f4f5f2&amp;title_color=2547c9&amp;text_color=171a17&amp;icon_color=1d7a46&amp;border_color=dadcd5" alt="Ayan's GitHub stats" height="165" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ayan1302&amp;layout=compact&amp;bg_color=f4f5f2&amp;title_color=2547c9&amp;text_color=171a17&amp;border_color=dadcd5" alt="Ayan's most used languages" height="165" />
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Ayan1302&background=f4f5f2&stroke=dadcd5&ring=2547c9&fire=bd4b0f&currStreakLabel=2547c9&sideLabels=171a17&dates=565d57" alt="Ayan's contribution streak" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Ayan1302&amp;background=f4f5f2&amp;stroke=dadcd5&amp;ring=2547c9&amp;fire=bd4b0f&amp;currStreakLabel=2547c9&amp;sideLabels=171a17&amp;dates=565d57" alt="Ayan's contribution streak" />
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ayan1302/Ayan1302/output/github-contribution-grid-snake-dark.svg" />
@@ -148,4 +137,4 @@ network graph matters more than it probably should.
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1d7a46,50:2547c9,100:171a17&height=120&section=footer&animation=fadeIn" alt="" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:1d7a46,50:2547c9,100:171a17&amp;height=120&amp;section=footer&amp;animation=fadeIn" alt="" width="100%" />
