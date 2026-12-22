@@ -1,55 +1,164 @@
+<!--
+  Ayan Mishra — GitHub profile
+  Design note: this borrows WinTune's own editorial report-card language:
+  warm paper, ink, one calm blue, plain verdicts before detail.
+-->
+
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:0d1117&height=220&section=header&text=ayan%20mishra&fontSize=56&fontColor=00c9a7&fontAlignY=42&desc=windows%20optimisation%2C%20measured%20%C2%B7%20built%20in%20public&descSize=16&descAlignY=64&animation=fadeIn&stroke=00c9a7&strokeWidth=1" alt="Ayan Mishra — Windows optimisation, measured" width="100%" />
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=16&duration=2800&pause=900&color=8B949E&center=true&vCenter=true&width=560&lines=%3E+measure+first%2C+tweak+second;%3E+preview+%E2%86%92+apply+%E2%86%92+undo;%3E+no+placebo+tweaks%2C+only+evidence;%3E+powerful+for+devs%2C+calm+for+mom" alt="measure first, tweak second" />
-[!GitHub](https://github.com/Ayan1302)
-[!WinTune](https://github.com/Ayan1302/WinTune)
-[!Bengaluru](https://github.com/Ayan1302)
-[!Building in public](https://github.com/Ayan1302/WinTune)
+
+# Ayan Mishra
+
+### I build Windows tools that show their work.
+
+**Measure → decide → apply with undo → watch for drift**
+
+Bengaluru, India · building in public · beginner's honesty, engineer's receipts
+
+[![WinTune](https://img.shields.io/badge/flagship-WinTune-2547c9?style=flat-square&labelColor=f4f5f2)](https://github.com/Ayan1302/WinTune)
+[![Tests](https://img.shields.io/badge/tests-547-1d7a46?style=flat-square&labelColor=f4f5f2)](https://github.com/Ayan1302/WinTune/actions)
+[![Licence](https://img.shields.io/badge/licence-MIT-171a17?style=flat-square&labelColor=f4f5f2)](https://github.com/Ayan1302/WinTune/blob/main/LICENSE)
+
 </div>
-01 · about
-I'm Ayan Mishra, building WinTune in Bengaluru — a Windows optimisation tool with one rule: measure first, change only what the numbers justify, and make every change undoable.<br><br>Most "optimisers" sell feelings: registry packs, RAM cleaners, FPS promises. WinTune audits network, memory, storage, processes and boot, explains findings in plain words, previews each fix, journals it, and proves before → after.<br><br>Two layers, one engine: a non-tech user double-clicks and clicks Preview → Do it → Undo; a developer gets the same fixes as PowerShell/Python commands, journals and JSON. If my mom can't use it without calling me, it isn't finished.
-◉ NOW<br>WinTune dashboard buttons, Fix what's safe, history & drift watch<br><br>◉ SHIPPED<br>WinTune exe + calm dashboard, CI/CD releases, 547 tests<br><br>◉ EXPLORING<br>Declarative Windows profiles, code signing, Winget<br><br>◉ ASK ME ABOUT<br>Windows internals, gaming latency, undo-first design
+
+---
+
+## Verdict first
+
+Most Windows “optimisers” ask you to trust a promise. I wanted the opposite:
+a tool that measures the machine, explains what it found in plain words,
+previews every change, writes an undo journal before touching anything, and
+then proves whether the change helped.
+
+That tool is **[WinTune](https://github.com/Ayan1302/WinTune)** — not a
+debloater, not a registry-tweak pack, and not an FPS promise. It audits
+network, memory, storage, processes, boot, battery and app updates; turns the
+results into a calm report card; and offers only fixes it can justify and
+reverse. Defender, the firewall, Windows Update and Windows services stay on.
+
+I’m still learning Git and GitHub in public. The commit history is part of
+the record: small releases, real-hardware bugs, fixes, and tests that grow
+every time reality finds an edge case.
+
+## The report card I build to
+
+| Check | Grade | What it means here |
+| --- | :---: | --- |
+| Evidence before changes | **A** | Latency, jitter, loss, memory pressure, storage and boot history are measured first. |
+| Undo | **A** | Preview, journal, apply, verify. Quarantine instead of auto-delete. |
+| Plain language | **A−** | “Your Downloads folder has loose files” before any jargon. |
+| Developer depth | **B+** | The same engine is available as commands, JSON, journals and profiles. |
+| Placebo tweaks | **—** | Deliberately absent: no RAM cleaners, Nagle folklore or magic registry packs. |
+| Distribution | **In progress** | Code signing, Winget and a wider first-user test are the honest next gaps. |
+
+## Two readers, one engine
+
+| If you are… | WinTune should feel like… |
+| --- | --- |
+| **My mom** | Double-click, read the verdict, tap **Preview → Do it → Undo**. No PowerShell, no scary red warnings, nothing irreversible. |
+| **A developer like me** | The same fixes as PowerShell/Python commands, structured results, journals, tests and a declarative `wintune.json` profile. |
+
+That split is the product: **powerful enough to inspect, calm enough to hand
+to family.**
+
+## Flagship: WinTune
+
+**Current state, honestly:** code **v1.22.2** · **547 tests** · latest
+published exe **v1.10.0**. The newest work is in the repository/ZIP path
+until the next exe release is tagged, tested and published. The exe is
+currently unsigned, so SmartScreen may warn; releases include checksums.
+
+- **Network, because games taught me to care:** gateway and internet latency,
+  jitter, packet loss, bufferbloat, DNS timing and Wi-Fi placement — built
+  from chasing CS2 and Valorant spikes without blaming the wrong thing.
+- **Storage without fear:** organise loose files, find hash-verified exact
+  duplicates, quarantine extras, relocate heavy folders, and undo from a
+  journal. Cross-drive copies get explicit warnings and progress.
+- **A dashboard that behaves like a report card:** short summary, grades,
+  calm fix cards, a full fix catalogue, **Fix what’s safe**, and
+  before → after proof that admits when a measurement did not improve.
+- **History that notices drift:** if DNS changes back or startup creep
+  returns, WinTune should say so instead of making you rediscover it.
+- **Safety as a feature:** localhost-only dashboard bridge, single-use plans,
+  protected-folder refusals, open-file and OneDrive-placeholder checks, and
+  no telemetry or uploads.
+
+[![CI](https://github.com/Ayan1302/WinTune/actions/workflows/ci.yml/badge.svg)](https://github.com/Ayan1302/WinTune/actions/workflows/ci.yml)
+[![CodeQL](https://github.com/Ayan1302/WinTune/actions/workflows/codeql.yml/badge.svg)](https://github.com/Ayan1302/WinTune/actions/workflows/codeql.yml)
+[![Latest release](https://img.shields.io/github/v/release/Ayan1302/WinTune?style=flat-square&labelColor=f4f5f2&color=2547c9)](https://github.com/Ayan1302/WinTune/releases)
+[![Stars](https://img.shields.io/github/stars/Ayan1302/WinTune?style=flat-square&labelColor=f4f5f2&color=bd4b0f)](https://github.com/Ayan1302/WinTune)
+
+The earlier prototype lives in
+**[WinTune-legacy](https://github.com/Ayan1302/WinTune-legacy)**. I keep it
+visible because the rebuild makes more sense when you can see what it learned
+from.
+
+## Earlier work — where the habits came from
+
+WinTune is the flagship, not the first attempt. The public trail before it:
+
+- **[NagrikSetu](https://github.com/Ayan1302/NagrikSetu)** — civic problem
+  reporting for citizens and authorities: photo/location complaints, tracking,
+  categories and an admin dashboard. React + TypeScript + Tailwind, built
+  mobile-first. This is where "the non-technical user comes first" started.
+- **[CRM](https://github.com/Ayan1302/CRM)** — full-stack CRM portal for
+  customers, invoices, inventory and expenses. React/Vite frontend,
+  Node/Express backend, MongoDB Atlas, deployed across Netlify and Render.
+- **[FaceDetection Attendance](https://github.com/Ayan1302/FaceDetection_Attendance_system)**
+  — Python/OpenCV face-recognition attendance with a timer lock against
+  early re-scanning. Early proof I like systems that verify, not assume.
+- **[Demo](https://github.com/Ayan1302/Demo)** — my first Git repository.
+  Kept visible on purpose; everyone starts somewhere.
+
+The thread across all of it: practical problems, real users, and tools that
+have to work outside a tutorial.
+
+## Field notes
+
+Things I’m actively learning or testing:
+
+- How much of a “slow PC” is measurable, and how much is folklore.
+- Whether a declarative profile can make a fresh Windows laptop feel like
+  *your* laptop in one verified pass.
+- How to explain administrator permission, SmartScreen and Controlled Folder
+  Access without frightening a non-technical user.
+- What code signing and Winget require for an independent Windows tool.
+- How to earn comparisons with Linux honestly — through reproducibility and
+  idle footprint, not slogans.
+
+Away from the terminal: films, late-night R&B, and ranked queues where the
+network graph matters more than it probably should.
+
+## Bench — tools I actually use
+
+| Tool | What I use it for |
+| --- | --- |
+| **PowerShell** | Windows audits, collectors, journal-first apply and undo |
+| **Python** | Analysis, dashboard bridge, packaging and testable logic |
+| **HTML / CSS / JavaScript** | The single-file WinTune report-card dashboard |
+| **Pester + Python tests** | Regression guards for real bugs found on real laptops |
+| **GitHub Actions** | CI, CodeQL, Windows exe builds and draft releases |
+| **PyInstaller** | Turning the launcher into a double-clickable `WinTune.exe` |
+| **Windows** | The machine under measurement — event logs, adapters, storage and all |
+| **React / TypeScript / Tailwind** | NagrikSetu civic app and CRM frontend |
+| **Node / Express / MongoDB** | CRM backend, invoices, inventory and expenses |
+| **OpenCV** | Face-recognition attendance experiments |
+
+No borrowed stack, no logo wall. If it is listed here, it is in the work.
+
+## Activity
+
 <div align="center">
-✦ if your PC feels slower than it should, start with a measurement ✦
-[!Explore WinTune](https://github.com/Ayan1302/WinTune)
-[!⭐ Star WinTune](https://github.com/Ayan1302/WinTune)
-[!Follow](https://github.com/Ayan1302)
-a star helps more people find the work, and tells me what to build next.
-</div>
-02 · selected work
-FLAGSHIP · ACTIVE 🪟 WinTune — Windows optimisation you can verify.
-  Not a debloater. Audits network / memory / storage / processes / boot, calm fix cards with real Preview → Apply → Undo buttons, Fix what's safe with before → after proof, organiser, hash-verified duplicates (quarantine, never delete), safe relocation, history & drift, declarative wintune.json profiles. Defender, firewall, Windows Update and services are never disabled.
-  powershell · python · windows · github-actions · pester · mit
-  [!CI](https://github.com/Ayan1302/WinTune/actions/workflows/ci.yml)
-  [!CodeQL](https://github.com/Ayan1302/WinTune/actions/workflows/codeql.yml)
-  [!Release](https://github.com/Ayan1302/WinTune/releases)
-  [!Stars](https://github.com/Ayan1302/WinTune/stargazers)
-  [!Licence: MIT](https://github.com/Ayan1302/WinTune/blob/main/LICENSE)
-  547 tests · code v1.22.2 · latest published exe v1.10.0 (unsigned, SmartScreen warns — checksum on the release page; newest dashboard via ZIP/WinTune.bat until v1.22.2 publishes). The release badge always shows what's actually downloadable.
-OPEN SOURCE · DASHBOARD 📊 WinTune Dashboard — your audit as a calm report card.
-  Grades, short summary, fix catalogue and before → after proof, parsed locally. Buttons work through a localhost-only bridge from the exe; opened alone it degrades to copy-command mode. Nothing uploaded.
-  html · css · javascript · localhost-bridge
-ARCHIVE · PROTOTYPE 🧪 WinTune-legacy — where it started.
-  The original PowerShell toolkit, kept read-only. The rebuild kept the philosophy — measure, decide, apply with undo, watch drift — and fixed the safety gaps.
-  powershell · windows
-+ more experiments
-network-audit     latency / jitter / loss grades, bufferbloat, DNS benchmark
-storage-tools     organiser, duplicates quarantine, cross-drive relocation
-boot-audit        real boot history from Windows event log, startup trims
-drift-watch       "your DNS changed back" — history that notices
-Off-screen: CS2 / Valorant latency, film, and late-night R&B on repeat.
-03 · toolkit
-<div align="center">
-<img src="https://skillicons.dev/icons?i=powershell,py,windows,github,githubactions,html,css,js,md,vscode&theme=dark&perline=10" alt="PowerShell, Python, Windows, GitHub, GitHub Actions, HTML, CSS, JavaScript, Markdown, VS Code" />
-powershell · python · pester · pyinstaller · winget · codeql · dependabot
-</div>
-04 · activity
-<div align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Ayan1302&background=0d1117&border=0d1117&ring=00c9a7&fire=00c9a7&currStreakLabel=00c9a7&sideLabels=8b949e&dates=8b949e&currStreakNum=c9d1d9&sideNums=c9d1d9&hide_border=true" alt="Ayan's GitHub streak" />
-<img src="https://raw.githubusercontent.com/Ayan1302/Ayan1302/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake" />
-</div>
-<div align="center">
-─────────── measure first. change only what the numbers justify. ───────────
-found this useful? ⭐ star WinTune · 🍴 fork it · 📬 open an issue
-<img src="https://komarev.com/ghpvc/?username=Ayan1302&label=visitors&color=0d1117&style=flat-square&labelColor=0d1117" alt="Profile visitors" />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ayan1302/Ayan1302/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Ayan1302/Ayan1302/output/github-contribution-grid-snake.svg" />
+  <img src="https://raw.githubusercontent.com/Ayan1302/Ayan1302/output/github-contribution-grid-snake.svg" alt="Ayan's contribution snake" />
+</picture>
+
+**Measure first. Change only what the numbers justify. Keep the undo.**
+
+[Try WinTune](https://github.com/Ayan1302/WinTune) ·
+[Read the releases](https://github.com/Ayan1302/WinTune/releases) ·
+[Open an issue](https://github.com/Ayan1302/WinTune/issues)
+
 </div>
