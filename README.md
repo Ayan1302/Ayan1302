@@ -6,20 +6,19 @@
 
 <div align="center">
 
-# Ayan Mishra
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2547c9,100:1d7a46&height=220&section=header&text=Ayan%20Mishra&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Windows%20tools%20that%20show%20their%20work&descAlignY=58&descSize=18" alt="Ayan Mishra — Windows tools that show their work" width="100%" />
 
-### I build Windows tools that show their work.
-
-**Measure → decide → apply with undo → watch for drift**
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=2547C9&center=true&vCenter=true&width=760&lines=Measure+%E2%86%92+decide+%E2%86%92+apply+with+undo;Mom-simple.+Developer-deep.;Linux+sysadmin+building+Windows+tools;No+placebo+tweaks.+Only+evidence." alt="Measure, decide, apply with undo — mom-simple, developer-deep" />
 
 **System Analyst / Linux–Unix System Administrator at Merck India (MGCC, Bengaluru)**
 
 Building in public · beginner's honesty, engineer's receipts
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ayan%20Mishra-0a66c2?style=flat-square&labelColor=f4f5f2&logo=linkedin&logoColor=0a66c2)](https://www.linkedin.com/in/ayan-mishra-56b821252/)
-[![WinTune](https://img.shields.io/badge/flagship-WinTune-2547c9?style=flat-square&labelColor=f4f5f2)](https://github.com/Ayan1302/WinTune)
-[![Tests](https://img.shields.io/badge/tests-547-1d7a46?style=flat-square&labelColor=f4f5f2)](https://github.com/Ayan1302/WinTune/actions)
-[![Licence](https://img.shields.io/badge/licence-MIT-171a17?style=flat-square&labelColor=f4f5f2)](https://github.com/Ayan1302/WinTune/blob/main/LICENSE)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ayan%20Mishra-0a66c2?style=for-the-badge&labelColor=f4f5f2&logo=linkedin&logoColor=0a66c2)](https://www.linkedin.com/in/ayan-mishra-56b821252/)
+[![WinTune](https://img.shields.io/badge/flagship-WinTune-2547c9?style=for-the-badge&labelColor=f4f5f2)](https://github.com/Ayan1302/WinTune)
+[![Tests](https://img.shields.io/badge/tests-547-1d7a46?style=for-the-badge&labelColor=f4f5f2)](https://github.com/Ayan1302/WinTune/actions)
+[![Licence](https://img.shields.io/badge/licence-MIT-171a17?style=for-the-badge&labelColor=f4f5f2)](https://github.com/Ayan1302/WinTune/blob/main/LICENSE)
+[![Profile views](https://komarev.com/ghpvc/?username=Ayan1302&label=profile+views&color=2547c9&style=for-the-badge&labelColor=f4f5f2)](https://github.com/Ayan1302)
 
 </div>
 
@@ -158,6 +157,11 @@ No borrowed stack, no logo wall. If it is listed here, it is in the work.
 
 <div align="center">
 
+<img src="https://github-readme-stats.vercel.app/api?username=Ayan1302&show_icons=true&bg_color=f4f5f2&title_color=2547c9&text_color=171a17&icon_color=1d7a46&border_color=dadcd5" alt="Ayan's GitHub stats" height="165" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ayan1302&layout=compact&bg_color=f4f5f2&title_color=2547c9&text_color=171a17&border_color=dadcd5" alt="Ayan's most used languages" height="165" />
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Ayan1302&background=f4f5f2&stroke=dadcd5&ring=2547c9&fire=bd4b0f&currStreakLabel=2547c9&sideLabels=171a17&dates=565d57" alt="Ayan's contribution streak" />
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ayan1302/Ayan1302/output/github-contribution-grid-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Ayan1302/Ayan1302/output/github-contribution-grid-snake.svg" />
@@ -171,3 +175,5 @@ No borrowed stack, no logo wall. If it is listed here, it is in the work.
 [Open an issue](https://github.com/Ayan1302/WinTune/issues)
 
 </div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1d7a46,100:2547c9&height=120&section=footer&animation=fadeIn" alt="" width="100%" />
