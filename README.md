@@ -12,8 +12,11 @@
 
 **Measure → decide → apply with undo → watch for drift**
 
-Bengaluru, India · building in public · beginner's honesty, engineer's receipts
+**System Analyst / Linux–Unix System Administrator at Merck India (MGCC, Bengaluru)**
 
+Building in public · beginner's honesty, engineer's receipts
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ayan%20Mishra-0a66c2?style=flat-square&labelColor=f4f5f2&logo=linkedin&logoColor=0a66c2)](https://www.linkedin.com/in/ayan-mishra-56b821252/)
 [![WinTune](https://img.shields.io/badge/flagship-WinTune-2547c9?style=flat-square&labelColor=f4f5f2)](https://github.com/Ayan1302/WinTune)
 [![Tests](https://img.shields.io/badge/tests-547-1d7a46?style=flat-square&labelColor=f4f5f2)](https://github.com/Ayan1302/WinTune/actions)
 [![Licence](https://img.shields.io/badge/licence-MIT-171a17?style=flat-square&labelColor=f4f5f2)](https://github.com/Ayan1302/WinTune/blob/main/LICENSE)
@@ -23,6 +26,11 @@ Bengaluru, India · building in public · beginner's honesty, engineer's receipt
 ---
 
 ## Verdict first
+
+By day I’m a **System Analyst / Linux–Unix System Administrator at Merck
+India (MGCC, Bengaluru)** — servers, systems and the discipline of changing
+production carefully. WinTune is that same discipline pointed at a home PC:
+measure, preview, journal, undo.
 
 Most Windows “optimisers” ask you to trust a promise. I wanted the opposite:
 a tool that measures the machine, explains what it found in plain words,
@@ -138,6 +146,7 @@ network graph matters more than it probably should.
 | **Pester + Python tests** | Regression guards for real bugs found on real laptops |
 | **GitHub Actions** | CI, CodeQL, Windows exe builds and draft releases |
 | **PyInstaller** | Turning the launcher into a double-clickable `WinTune.exe` |
+| **Linux / Unix** | Day job: system administration at Merck India (MGCC, Bengaluru) |
 | **Windows** | The machine under measurement — event logs, adapters, storage and all |
 | **React / TypeScript / Tailwind** | NagrikSetu civic app and CRM frontend |
 | **Node / Express / MongoDB** | CRM backend, invoices, inventory and expenses |
