@@ -29,15 +29,10 @@ Administrator at Merck India (MGCC, Bengaluru)**. Servers, shells and careful
 production changes are my day job; building tools for real people is what I
 do with the rest of the terminal time.
 
-My bias is simple: I trust systems I can inspect. Linux taught me that —
-plain files, honest logs, reproducible setups, undo when you're wrong. I
-carry that discipline into everything I build, including, ironically, a
-Windows tool. WinTune is one chapter of that story, not the whole book.
-There will be many more projects; this profile is the lab notebook.
-
-I'm still learning Git and GitHub in public. Small releases, real-hardware
-bugs, fixes, tests that grow when reality finds an edge case — the commit
-history is part of the record.
+My bias is simple: I trust systems I can inspect — plain files, honest
+logs, reproducible setups, undo when you're wrong. WinTune is one chapter
+of that story, not the whole book. I'm still learning Git and GitHub in
+public; the commit history is part of the record.
 
 ## How I build
 
@@ -86,17 +81,9 @@ public list above is everything a visitor can actually open today.
 
 ## What's next
 
-This is a lab, not a monument. Directions I'm actively exploring:
-
-- **More Linux/Unix tooling** — the home turf deserves more of my build time:
-  automation, observability, and sysadmin tools with the same evidence-first rules.
-- **Declarative setups everywhere** — dotfiles thinking for every machine I touch.
-- **Tools for non-technical users** — mom-simple surface, developer-deep engine.
-- **Whatever real problem shows up next** — civic, systems, gaming networks,
-  or something I haven't met yet.
-
-Open to ideas, issues and collaboration. If a project here sparks something,
-open an issue on it — or bring a problem worth measuring.
+More Linux/Unix tooling, declarative setups everywhere, mom-simple surface
+with a developer-deep engine — and whatever real problem shows up next.
+Open to ideas, issues and collaboration.
 
 ## Bench — tools I actually use
 
@@ -115,13 +102,10 @@ No borrowed stack, no logo wall. If it is listed here, it is in the work.
 
 ## Field notes
 
-- How much of a "slow PC" is measurable, and how much is folklore.
-- Earning comparisons with Linux honestly — reproducibility and footprint, not slogans.
-- Explaining permissions and security warnings without frightening non-technical users.
-- Chasing CS2 / Valorant network spikes without blaming the wrong thing.
-
-Away from the terminal: films, late-night R&amp;B, and ranked queues where the
-network graph matters more than it probably should.
+How much of a "slow PC" is measurable vs folklore · earning comparisons
+with Linux honestly · explaining security warnings without frightening
+non-technical users · chasing CS2 / Valorant network spikes with evidence.
+Away from the terminal: films, late-night R&B, ranked queues.
 
 ## Activity
 
