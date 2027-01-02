@@ -65,6 +65,14 @@ Equal weight, different lessons. More coming.
   [![CodeQL](https://github.com/Ayan1302/WinTune/actions/workflows/codeql.yml/badge.svg)](https://github.com/Ayan1302/WinTune/actions/workflows/codeql.yml)
   [![Stars](https://img.shields.io/github/stars/Ayan1302/WinTune?style=flat-square&labelColor=f4f5f2&color=bd4b0f)](https://github.com/Ayan1302/WinTune)
 
+- **[CVE Prioritiser](https://github.com/Ayan1302/cve-prioritiser)** — your
+  server has hundreds of known vulnerabilities; which one do you fix first?
+  Scans installed packages (dpkg/rpm, local or over SSH), then ranks every
+  CVE by real-world exploit risk: CISA KEV first, then CVSS + EPSS. Shows
+  the fixed version for each and alerts when a new KEV entry hits your system.
+  *Python, zero dependencies · HTML report · tests + CI.*
+  [![Tests](https://github.com/Ayan1302/cve-prioritiser/actions/workflows/tests.yml/badge.svg)](https://github.com/Ayan1302/cve-prioritiser/actions/workflows/tests.yml)
+
 ### 👁️ Applied experiments
 
 - **[FaceDetection Attendance](https://github.com/Ayan1302/FaceDetection_Attendance_system)**
