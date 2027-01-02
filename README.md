@@ -112,8 +112,6 @@ Away from the terminal: films, late-night R&B, ranked queues.
 <div align="center">
 
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Ayan1302&amp;background=f4f5f2&amp;stroke=dadcd5&amp;ring=2547c9&amp;fire=bd4b0f&amp;currStreakLabel=2547c9&amp;sideLabels=171a17&amp;dates=565d57" alt="Ayan's contribution streak" />
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ayan1302/Ayan1302/output/github-contribution-grid-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Ayan1302/Ayan1302/output/github-contribution-grid-snake.svg" />
