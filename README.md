@@ -111,8 +111,6 @@ Away from the terminal: films, late-night R&B, ranked queues.
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Ayan1302&amp;show_icons=true&amp;bg_color=f4f5f2&amp;title_color=2547c9&amp;text_color=171a17&amp;icon_color=1d7a46&amp;border_color=dadcd5" alt="Ayan's GitHub stats" height="165" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ayan1302&amp;layout=compact&amp;bg_color=f4f5f2&amp;title_color=2547c9&amp;text_color=171a17&amp;border_color=dadcd5" alt="Ayan's most used languages" height="165" />
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=Ayan1302&amp;background=f4f5f2&amp;stroke=dadcd5&amp;ring=2547c9&amp;fire=bd4b0f&amp;currStreakLabel=2547c9&amp;sideLabels=171a17&amp;dates=565d57" alt="Ayan's contribution streak" />
 
